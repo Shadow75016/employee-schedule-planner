@@ -1,0 +1,90 @@
+{
+  "next_id": 7,
+  "free_ids": [],
+  "staff": [
+    {
+      "id": 1,
+      "nom": "bob",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    },
+    {
+      "id": 2,
+      "nom": "clara",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    },
+    {
+      "id": 3,
+      "nom": "sophie",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "jean",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    },
+    {
+      "id": 5,
+      "nom": "paul",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    },
+    {
+      "id": 6,
+      "nom": "xavier",
+      "heures": 30,
+      "jours": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ]
+    }
+  ]
+}
