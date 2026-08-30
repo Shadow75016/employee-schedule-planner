@@ -1,0 +1,37 @@
+{
+  "Lundi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Mardi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Mercredi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Jeudi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Vendredi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Samedi": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "20:00"
+  },
+  "Dimanche": {
+    "ouvert": true,
+    "debut": "09:00",
+    "fin": "12:30"
+  }
+}

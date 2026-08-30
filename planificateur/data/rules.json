@@ -1,0 +1,14 @@
+{
+  "enforce_breaks": true,
+  "break_after_hours": 6.0,
+  "break_min_minutes": 10,
+  "enforce_daily_max_hours": false,
+  "daily_max_hours": 10.0,
+  "enforce_weekly_max_hours": false,
+  "weekly_max_hours": 48.0,
+  "enforce_daily_rest": false,
+  "min_daily_rest_hours": 11.0,
+  "enforce_weekly_rest": false,
+  "min_weekly_rest_hours": 35.0,
+  "default_need": 2
+}
